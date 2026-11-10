@@ -25,6 +25,6 @@ After a yes:
 
 - Carry over a block: `update_blocks` with the `blockId` and tomorrow's `startLocal` and `endLocal` in a free slot (check tomorrow with `get_blocks` first). If the Stack is on and the user does not care about the time, set `plannedFor` tomorrow on the task with `update_tasks` and `delete_blocks` on today's block instead.
 - Carry over a planned task with no block: `update_tasks` with `plannedFor` tomorrow.
-- Done after all: `update_tasks` with `completed` true, which closes the task. Use `update_blocks` with `completed` true only when the user wants the block marked and the task kept open.
+- Done after all: `update_tasks` with `completed` true, which completes the task. `update_blocks` with `completed` true marks one block done; on the task's last open block it also completes the task, and `update_tasks` with `completed` false reopens it.
 - Drop: `delete_blocks` for the block, or `update_tasks` with `plannedFor` null for a planned task.
 - Note: `save_journal_note`.
