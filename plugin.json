@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "superfocus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Brief your morning, plan your day, close it, review your week, capture tasks and check in on goals with your Superfocus season, goals, tasks and calendar.",
   "author": {
     "name": "SuperOS Labs",
@@ -93,7 +93,7 @@
         }
       },
       "publication": {
-        "release_notes": "First release. Brief your morning, plan your day from your open tasks and calendar, close the day, run a weekly review, turn notes into tasks under your goals and check in on goal progress."
+        "release_notes": "Support day-only and repeating tasks or habits without a clock time, update task estimate parameter guidance, and point MCP setup instructions to Toolkit > Integrations > MCP."
       }
     }
   }
