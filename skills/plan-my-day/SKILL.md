@@ -19,11 +19,11 @@ Default to today unless the user names the day. After 17:00 local, or when today
 2. Call `get_goals` for priorities. Call `get_tasks` for open tasks with deadlines, estimates and `plannedFor`. Call `get_blocks` with `startDate` and `endDate` set to the day. Every block it returns is taken, recurring ones included.
 3. Pick the daily highlight: the one task that matters most today. Order of preference: a task already planned for the day, then the nearest deadline, then the top task of the highest-priority goal. Put it in the first free deep-work slot.
 4. Fill with fewer, longer blocks: two or three deep-work blocks with one concrete task each, then a short list of quick wins for the gaps. Plan at most four to six hours of task blocks. Never fill every free slot, leave a break after any meeting longer than an hour. If the plan does not fit, say what you left out and why.
-5. A task the user wants on the day without a clock time gets `plannedFor` through `update_tasks` when the Stack is on, which projects it into free time. With the Stack off it needs a block.
+5. A task the user wants on the day without a clock time gets `plannedFor` through `update_tasks` (with the Stack on it is projected into free time; with the Stack off it sits at the top of that day).
 
 ## Before writing
 
-Show the plan as a short list of times and tasks and ask for a yes. Do not call any write tool before the user agrees. No write tools listed: say edits are off for this connection (Superfocus > Settings > Integrations > MCP) and give the plan as text.
+Show the plan as a short list of times and tasks and ask for a yes. Do not call any write tool before the user agrees. No write tools listed: say edits are off for this connection (Superfocus > Toolkit > Integrations > MCP) and give the plan as text.
 
 After a yes:
 

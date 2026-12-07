@@ -19,11 +19,11 @@ The day is ending. The user wants a quick account of it and a clean start tomorr
 
 ## Before writing
 
-Show the carry-over list and the note and ask for a yes. No write tools listed: say edits are off for this connection (Superfocus > Settings > Integrations > MCP) and give the summary as text.
+Show the carry-over list and the note and ask for a yes. No write tools listed: say edits are off for this connection (Superfocus > Toolkit > Integrations > MCP) and give the summary as text.
 
 After a yes:
 
-- Carry over a block: `update_blocks` with the `blockId` and tomorrow's `startLocal` and `endLocal` in a free slot (check tomorrow with `get_blocks` first). If the Stack is on and the user does not care about the time, set `plannedFor` tomorrow on the task with `update_tasks` and `delete_blocks` on today's block instead.
+- Carry over a block: `update_blocks` with the `blockId` and tomorrow's `startLocal` and `endLocal` in a free slot (check tomorrow with `get_blocks` first). If the user does not care about the time, set `plannedFor` tomorrow on the task with `update_tasks` and `delete_blocks` on today's block instead.
 - Carry over a planned task with no block: `update_tasks` with `plannedFor` tomorrow.
 - Done after all: `update_tasks` with `completed` true, which closes the task. Use `update_blocks` with `completed` true only when the user wants the block marked and the task kept open.
 - Drop: `delete_blocks` for the block, or `update_tasks` with `plannedFor` null for a planned task.

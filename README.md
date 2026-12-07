@@ -40,7 +40,7 @@ gemini extensions install https://github.com/superos-labs/superfocus-plugins
 
 ## Edits
 
-Read access is always on. If the write tools are missing, edits are off for your connection. Change this in Superfocus under Settings > Integrations > MCP. The skills always show proposed changes and ask for a yes before writing.
+Read access is always on. If the write tools are missing, edits are off for your connection. Change this in Superfocus under Toolkit > Integrations > MCP. The skills always show proposed changes and ask for a yes before writing.
 
 ## Privacy Policy
 

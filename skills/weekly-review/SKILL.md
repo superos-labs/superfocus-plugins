@@ -29,6 +29,6 @@ Monday or Tuesday means last calendar week. Any other day means this week so far
 
 ## Before writing
 
-Reading and summarizing needs no confirmation. Before any write, show what you will save or book and ask for a yes. No write tools listed: say edits are off for this connection (Superfocus > Settings > Integrations > MCP) and deliver the review as text.
+Reading and summarizing needs no confirmation. Before any write, show what you will save or book and ask for a yes. No write tools listed: say edits are off for this connection (Superfocus > Toolkit > Integrations > MCP) and deliver the review as text.
 
 Keep the review short. Say plainly when there is not enough data for a goal.

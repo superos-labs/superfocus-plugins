@@ -22,6 +22,6 @@ The user wants to see where they stand on one goal or all of them, and what to d
 
 ## Before writing
 
-Only change something when the user asks. Show the proposed change, for example "mark milestone X as reached" or "move its deadline to 2026-11-15", and ask for a yes. Marking a milestone reached also completes its tasks and removes their calendar blocks, so say that before asking. No write tools listed: say edits are off for this connection (Superfocus > Settings > Integrations > MCP).
+Only change something when the user asks. Show the proposed change, for example "mark milestone X as reached" or "move its deadline to 2026-11-15", and ask for a yes. Marking a milestone reached also completes its tasks and removes their calendar blocks, so say that before asking. No write tools listed: say edits are off for this connection (Superfocus > Toolkit > Integrations > MCP).
 
 After a yes: `update_goals` and `update_milestones` change existing ones, `create_goals` adds a goal, `create_milestones` adds a milestone under its `goalId`.
